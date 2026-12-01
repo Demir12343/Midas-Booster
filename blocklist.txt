@@ -1,3 +1,2 @@
 # Stormy Tweaks - revoked license keys (one per line).
 # Add a key to disable it on every copy at the next launch.
-STORMY-AAAA-H6PV-2DPP-4GUC
